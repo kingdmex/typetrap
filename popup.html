@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <style>
+    body {
+      width: 300px;
+      padding: 16px;
+      background: #0a0a0a;
+      color: #ff4444;
+      font-family: monospace;
+    }
+    h2 {
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    input, button {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0;
+      background: #1a1a1a;
+      color: #ffffff;
+      border: 1px solid #ff4444;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #ff4444;
+      color: #000000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #wpm-display {
+      text-align: center;
+      font-size: 18px;
+      color: #ff4444;
+    }
+  </style> 
+     </head>
+  <body>
+    <h2>Type trap</h2>
+    <p id="wpm-display">Current WPM: --</p>
+    <input type="number" id ="wpm" placeholder="Your limit"/>
+    <input type="checkbox" id="toggle"/>  
+    <label for="toggle">ON/OFF</label>
+    <label>API Key:</label>
+    <input type="password" id="apiKey"placeholder="Your API key"/>
+    <button id="save">Save</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
